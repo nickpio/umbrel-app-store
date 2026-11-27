@@ -9,7 +9,7 @@ services:
       PROXY_AUTH_BLACKLIST: "/wallet,/wallet/*"
 
   app:
-    image: ghcr.io/nickpio/sovbalance/app:1.7.4@sha256:b814f521fc7836540d858d1c7530c03f459e662e78d37570328c7d630d5292a2
+    image: ghcr.io/nickpio/sovbalance/app:1.7.5@sha256:b271eb0e512ff021f93b00d4362b348f2e68b8a356697cc14ec61e59275e0ccd
     restart: on-failure
     stop_grace_period: 1m
     depends_on:
