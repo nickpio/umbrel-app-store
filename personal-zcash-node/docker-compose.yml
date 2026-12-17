@@ -9,7 +9,7 @@ services:
       APP_PORT: 3000
 
   app:
-    image: ghcr.io/nickpio/umbrel-zcash:v0.1.25@sha256:5a44ba49594c8394f0937922eaf87eade369dafef68ee26f4a07ef43ffb92711
+    image: ghcr.io/nickpio/umbrel-zcash:v0.1.26@sha256:35a0187f70920e24fbfdea33d76ed5e44dcc9988d30fd784a230f215c5935f38
     user: '1000:1000'
     restart: on-failure
     stop_grace_period: 15m30s
