@@ -2,9 +2,9 @@ manifestVersion: 1.1
 id: personal-zcash-node
 name: Zcash Node
 tagline: Run your own Zcash full node
-icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.27
+icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.28
 category: finance
-version: "0.1.27"
+version: "0.1.28"
 port: 8230
 description: >-
   Run a Zcash full node on umbrelOS, powered by Zebra or Zakura, with a
@@ -30,23 +30,23 @@ path: ""
 dependencies: []
 gallery: []
 releaseNotes: |-
-  v0.1.27: Bump Zakura to 1.10.2
+  v0.1.28: Bump Zakura to 1.11.0
 
-  Bump Zakura to 1.10.2
+  Bump Zakura to 1.11.0
 
-  Node update: https://github.com/nickpio/umbrel-zcash/pull/39
+  Node update: https://github.com/nickpio/umbrel-zcash/pull/40
 
-  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.27@sha256:38896195dbba43f0a9605f6d9005d67d246bdbe54f8c5146e8eb2ae2e83ec0c6`
+  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.28@sha256:64c7a09c9d120e3dc45681c53012cee04efaf2c2c85c0355583ce88d33467d7b`
 
   The previous release of each node remains available as the pinned rollback preset under Settings.
 
   ## What's Changed
-  * Bump Zakura to 1.10.2 by @github-actions[bot] in https://github.com/nickpio/umbrel-zcash/pull/39
+  * Bump Zakura to 1.11.0 by @github-actions[bot] in https://github.com/nickpio/umbrel-zcash/pull/40
 
 
-  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.26...v0.1.27
+  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.27...v0.1.28
 
-  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.27
+  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.28
 widgets:
   - id: stats
     type: four-stats
