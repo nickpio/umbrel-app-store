@@ -2,9 +2,9 @@ manifestVersion: 1.1
 id: personal-zcash-node
 name: Zcash Node
 tagline: Run your own Zcash full node
-icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.28
+icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.29
 category: finance
-version: "0.1.28"
+version: "0.1.29"
 port: 8230
 description: >-
   Run a Zcash full node on umbrelOS, powered by Zebra or Zakura, with a
@@ -30,23 +30,22 @@ path: ""
 dependencies: []
 gallery: []
 releaseNotes: |-
-  v0.1.28: Bump Zakura to 1.11.0
+  v0.1.29: Safe rollback presets
 
-  Bump Zakura to 1.11.0
+  Safe rollback presets
 
-  Node update: https://github.com/nickpio/umbrel-zcash/pull/40
+  Node update: https://github.com/nickpio/umbrel-zcash/pull/41
 
-  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.28@sha256:64c7a09c9d120e3dc45681c53012cee04efaf2c2c85c0355583ce88d33467d7b`
+  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.29@sha256:ed8ea9963520c759e01c68397dc917fedc1d18a19f3f119770b5a7b14a957349`
 
   The previous release of each node remains available as the pinned rollback preset under Settings.
-
   ## What's Changed
-  * Bump Zakura to 1.11.0 by @github-actions[bot] in https://github.com/nickpio/umbrel-zcash/pull/40
+  * fix: safe rollback presets (Zebra 8.0.0, withdraw Zakura 1.10.2) by @nickpio in https://github.com/nickpio/umbrel-zcash/pull/41
 
 
-  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.27...v0.1.28
+  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.28...v0.1.29
 
-  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.28
+  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.29
 widgets:
   - id: stats
     type: four-stats
