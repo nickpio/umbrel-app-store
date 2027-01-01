@@ -2,9 +2,9 @@ manifestVersion: 1.1
 id: personal-zcash-node
 name: Zcash Node
 tagline: Run your own Zcash full node
-icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.29
+icon: https://raw.githubusercontent.com/nickpio/umbrel-app-store/main/personal-zcash-node/icon.png?v=0.1.30
 category: finance
-version: "0.1.29"
+version: "0.1.30"
 port: 8230
 description: >-
   Run a Zcash full node on umbrelOS, powered by Zebra or Zakura, with a
@@ -30,22 +30,22 @@ path: ""
 dependencies: []
 gallery: []
 releaseNotes: |-
-  v0.1.29: Safe rollback presets
+  v0.1.30: Bump Zakura to 1.11.1 and fix withdrawn rollback handling
 
-  Safe rollback presets
+  Bump Zakura to 1.11.1 and fix withdrawn rollback handling
 
-  Node update: https://github.com/nickpio/umbrel-zcash/pull/41
+  Node update: https://github.com/nickpio/umbrel-zcash/pull/44
 
-  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.29@sha256:ed8ea9963520c759e01c68397dc917fedc1d18a19f3f119770b5a7b14a957349`
+  Container image: `ghcr.io/nickpio/umbrel-zcash:v0.1.30@sha256:ea140ec6a2504d931f35a0a2055d0742ceab80acf62d2a009726241d961236ee`
 
-  The previous release of each node remains available as the pinned rollback preset under Settings.
+  The previous Latest release of each node remains available as a pinned rollback preset under Settings when still shipped; withdrawn presets listed in `WITHDRAWN_PINNED_VERSIONS` are not offered.
   ## What's Changed
-  * fix: safe rollback presets (Zebra 8.0.0, withdraw Zakura 1.10.2) by @nickpio in https://github.com/nickpio/umbrel-zcash/pull/41
+  * Fix withdrawn node version types; bump Zakura to 1.11.1 (v0.1.30) by @nickpio in https://github.com/nickpio/umbrel-zcash/pull/44
 
 
-  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.28...v0.1.29
+  **Full Changelog**: https://github.com/nickpio/umbrel-zcash/compare/v0.1.29...v0.1.30
 
-  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.29
+  https://github.com/nickpio/umbrel-zcash/releases/tag/v0.1.30
 widgets:
   - id: stats
     type: four-stats
